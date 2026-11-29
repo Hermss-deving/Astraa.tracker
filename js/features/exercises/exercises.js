@@ -5,5 +5,5 @@ import { title, emptyState } from '../../ui/components.js';
 export function exercisesScreen() {
   return h('section', {},
     title('Exercises'),
-    emptyState('Your library is empty', 'Creating and editing exercises arrives in the next phase.'));
+    emptyState('Your library is empty', 'Seems Hermess is being really lazy lol'));
 }
