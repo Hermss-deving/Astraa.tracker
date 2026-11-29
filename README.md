@@ -1,2 +1,2 @@
-# Astraa.tracker
+# Astrac
 Herms coaching official Training tracker 
