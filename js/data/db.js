@@ -79,3 +79,7 @@ export const getAll = (store) => single(store, 'readonly', (s) => s.getAll());
 export const getById = (store, id) => single(store, 'readonly', (s) => s.get(id));
 export const save = (store, record) => single(store, 'readwrite', (s) => s.put(record));
 export const remove = (store, id) => single(store, 'readwrite', (s) => s.delete(id));
+
+/** All records whose indexed field equals the value. */
+export const getAllByIndex = (store, index, value) =>
+  single(store, 'readonly', (s) => s.index(index).getAll(value));

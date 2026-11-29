@@ -4,7 +4,7 @@
  * when offline you get the saved copy.
  */
 const CACHE_PREFIX = 'astrac-';
-const CACHE_NAME = `${CACHE_PREFIX}v1`;
+const CACHE_NAME = `${CACHE_PREFIX}v2`;
 
 // IMPORTANT: when you add a new file to the app, add it to this list too.
 const APP_FILES = [
@@ -14,23 +14,43 @@ const APP_FILES = [
   'assets/icons/icon-192.png',
   'assets/icons/icon-512.png',
   'assets/icons/icon-maskable-512.png',
-  'css/tokens.css',
   'css/base.css',
   'css/components.css',
+  'css/features.css',
+  'css/tokens.css',
   'js/app.js',
-  'js/router.js',
-  'js/data/schema.js',
-  'js/data/db.js',
   'js/data/backup.js',
+  'js/data/db.js',
+  'js/data/images.js',
+  'js/data/repositories/athletes.js',
+  'js/data/repositories/exercises.js',
+  'js/data/repositories/plans.js',
   'js/data/repositories/settings.js',
-  'js/ui/dom.js',
-  'js/ui/components.js',
-  'js/ui/install.js',
-  'js/features/plans/plans.js',
+  'js/data/schema.js',
+  'js/domain/format.js',
+  'js/domain/options.js',
+  'js/domain/progression.js',
+  'js/features/athletes/athlete-form.js',
+  'js/features/athletes/athlete-profile.js',
+  'js/features/athletes/athletes.js',
+  'js/features/exercises/exercise-form.js',
   'js/features/exercises/exercises.js',
   'js/features/history/history.js',
-  'js/features/athletes/athletes.js',
-  'js/features/settings/settings.js'
+  'js/features/plans/cycle-actions.js',
+  'js/features/plans/cycle-page.js',
+  'js/features/plans/plan-form.js',
+  'js/features/plans/plan-page.js',
+  'js/features/plans/plans.js',
+  'js/features/plans/session-page.js',
+  'js/features/settings/settings.js',
+  'js/router.js',
+  'js/ui/components.js',
+  'js/ui/dialogs.js',
+  'js/ui/dom.js',
+  'js/ui/forms.js',
+  'js/ui/install.js',
+  'js/ui/nav.js',
+  'js/ui/page.js'
 ];
 
 self.addEventListener('install', (event) => {
