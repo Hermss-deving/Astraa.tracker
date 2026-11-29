@@ -1,0 +1,26 @@
+name: Unpack Astrac
+on:
+  push:
+    paths: ['astrac.zip']
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Unzip and save
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ ! -f astrac.zip ]; then echo "No zip found"; exit 0; fi
+          unzip -o astrac.zip
+          rm astrac.zip
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Unpack Astrac"
+          git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || echo "Pages is not enabled yet"
