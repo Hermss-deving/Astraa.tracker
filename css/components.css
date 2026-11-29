@@ -76,3 +76,19 @@
 }
 .plans-message h2 { font-size: 1.5rem; }   /* title size */
 .plans-message p { font-size: 1rem; color: var(--color-muted); }
+/* Main button fixed above the bottom menu */
+.bottom-action {
+  position: fixed;
+  z-index: 1;
+  left: var(--space-2);
+  right: var(--space-2);
+  bottom: calc(var(--nav-height) + var(--space-2) + env(safe-area-inset-bottom));
+  display: grid;
+  max-width: 608px;
+  margin: 0 auto;
+}
+.has-bottom-action { padding-bottom: calc(var(--tap-size) + var(--space-3)); }
+/* Keeps pop-up messages above the button */
+body:has(.bottom-action) .toast {
+  bottom: calc(var(--nav-height) + var(--tap-size) + var(--space-4) + env(safe-area-inset-bottom));
+}
