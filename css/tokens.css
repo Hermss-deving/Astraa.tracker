@@ -1,0 +1,25 @@
+/* Design tokens: the app's colors, sizes and fonts.
+   CUSTOMIZE: change a value here and it changes everywhere. */
+:root {
+  /* ASTRAA palette */
+  --color-black: #0A0A0A;
+  --color-bone: #F5F4F0;
+  --color-orange: #E8570A;   /* accent: use very little */
+
+  /* Grays derived from black and bone */
+  --color-surface: #151515;
+  --color-border: #2C2C2B;
+  --color-muted: #A3A29F;
+
+  --font-main: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2.5rem;
+
+  --radius: 12px;
+  --tap-size: 48px;          /* minimum button height, easy to hit in the gym */
+  --header-height: 56px;
+  --nav-height: 64px;
+}

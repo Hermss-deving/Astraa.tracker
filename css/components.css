@@ -1,0 +1,68 @@
+/* Reusable pieces: titles, cards, buttons, dialogs, messages. */
+.stack { display: grid; gap: var(--space-2); }
+
+.title { margin-bottom: var(--space-3); }
+.title::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 3px;
+  margin-top: var(--space-1);
+  background: var(--color-orange);
+}
+
+.card {
+  display: grid;
+  gap: var(--space-1);
+  padding: var(--space-2);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+.card--empty { padding: var(--space-4) var(--space-2); text-align: center; }
+.muted { color: var(--color-muted); }
+
+.button {
+  min-height: var(--tap-size);
+  padding: 0 var(--space-3);
+  font: inherit;
+  font-weight: 700;
+  color: var(--color-black);
+  background: var(--color-bone);
+  border: 1px solid var(--color-bone);
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+.button--secondary { color: var(--color-bone); background: transparent; }
+.button:disabled { opacity: 0.5; cursor: default; }
+
+.dialog {
+  width: min(90vw, 400px);
+  padding: var(--space-3);
+  color: var(--color-bone);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+.dialog::backdrop { background: rgb(0 0 0 / 75%); }
+
+.toast {
+  position: fixed;
+  z-index: 3;
+  left: var(--space-2);
+  right: var(--space-2);
+  bottom: calc(var(--nav-height) + var(--space-2) + env(safe-area-inset-bottom));
+  max-width: 608px;
+  margin: 0 auto;
+  padding: var(--space-2);
+  color: var(--color-black);
+  background: var(--color-bone);
+  border-left: 4px solid var(--color-orange);
+  border-radius: var(--radius);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s, visibility 0.2s;
+}
+.toast--visible { opacity: 1; visibility: visible; }
+
+.hidden { display: none; }
