@@ -7,5 +7,5 @@ export function exercisesScreen() {
     title('Exercises'),
     emptyState('Your library is empty', 'Seems Hermess is being really lazy lol'),
     h('div', { class: 'bottom-action' },
-      button('Add exercise', () => {}))));
+      button('Add exercise', () => {})));
 }
